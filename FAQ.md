@@ -142,4 +142,4 @@ Versions before 0.25.2 showed the release notes exactly as typed. From 0.25.2 on
 
 ---
 
-Still stuck? Ask Dave.
+Still stuck? Ask Dave, or email **roadworthy.app.dev@gmail.com**.
