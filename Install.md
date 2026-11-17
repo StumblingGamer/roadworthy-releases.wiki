@@ -37,7 +37,7 @@ You can bring those hours into Roadworthy. See [Bringing in hours from RoadReady
 
 ## New versions
 
-When there's a new version, Roadworthy says so at the top of the screen. Tap **Update**. The first time, your phone asks if Roadworthy can install apps: turn on the switch, go back, and tap **Update** again. Then tap **Install**. Your drives are kept.
+When there's a new version, Roadworthy shows what's new each time you open it, and a line at the top of the screen stays until you update. Tap **Update**. The first time, your phone asks if Roadworthy can install apps: turn on the switch, go back, and tap **Update** again. Then tap **Install**. Your drives are kept.
 
 ---
 
