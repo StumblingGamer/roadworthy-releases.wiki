@@ -2,7 +2,7 @@
 
 The driver's **Home** tab shows:
 
-- **Total driving time**, how much of it was at night, and the number of drives.
+- **Total driving time** against the hours needed (of 50h), how much is left to go, the night hours (of 10h), and the number of drives.
 - A card for each of the state's goals, with a bar showing day and night hours so far.
 - The latest drives.
 
