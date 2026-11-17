@@ -8,6 +8,7 @@ Roadworthy works on **Android** phones only.
 
 - **[Logging drives](Logging-drives)**: start and stop a drive, the details, day and night, past drives, fixing and deleting drives.
 - **[Progress and the driving log](Progress-and-driving-log)**: hours toward Michigan's goals, the printable log, finishing a log.
+- **[Levels and badges](Achievements)**: XP, levels, skills and badges, and how to earn them.
 - **[Drivers and family](Drivers-and-family)**: adding a driver, inviting family, what each role can do, handing a driver over.
 - **[Backup and RoadReady](Backup-and-RoadReady)**: how backup works, the status line, bringing in RoadReady hours, getting deleted things back.
 - **[Settings and your account](Settings-and-account)**: profile, driving area, app lock, colors, updates, signing out, deleting your account.
