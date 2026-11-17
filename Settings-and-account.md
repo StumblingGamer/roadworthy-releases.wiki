@@ -30,7 +30,7 @@ Under **Theme**, pick a color style (Roadworthy, Fresh, Night Drive or Open Road
 
 ## Updates
 
-When there's a new version, a line at the top of the screen says so. Tap **Update** to see what's new, then **Update** again.
+When there's a new version, Roadworthy shows what's new each time you open it. Tap **Update**. **Later** closes the message, but a line at the top of the screen stays until you update; tap **Update** on it any time.
 
 1. The first time, your phone asks you to allow Roadworthy to install apps. Tap **Open settings**, turn on the switch, go back, and tap **Update** again.
 2. Tap **Install** when your phone asks.
