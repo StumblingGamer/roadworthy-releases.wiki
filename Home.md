@@ -25,3 +25,7 @@ Roadworthy works on **Android** phones only.
   - **Reports**: totals, and the printable driving log (PDF).
   - **Family**: who shares this driver, invitations and roles.
   - **Driver**: RoadReady import, finishing the log, and deleting the driver.
+
+## Contact
+
+Questions, problems or ideas: ask Dave, or email **roadworthy.app.dev@gmail.com**.
