@@ -41,4 +41,4 @@ When there's a new version, Roadworthy shows what's new each time you open it, a
 
 ---
 
-More help: **[Help topics](Home)** · **[Questions and problems](FAQ)**. Something wrong? Ask Dave.
+More help: **[Help topics](Home)** · **[Questions and problems](FAQ)**. Something wrong? Ask Dave, or email **roadworthy.app.dev@gmail.com**.
