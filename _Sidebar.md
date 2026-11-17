@@ -3,6 +3,7 @@
 - [How to install](Install)
 - [Logging drives](Logging-drives)
 - [Progress and the driving log](Progress-and-driving-log)
+- [Levels and badges](Achievements)
 - [Drivers and family](Drivers-and-family)
 - [Backup and RoadReady](Backup-and-RoadReady)
 - [Settings and your account](Settings-and-account)
