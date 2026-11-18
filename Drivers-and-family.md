@@ -24,6 +24,8 @@ Everyone who shares a driver has a role. You can see your role under the driver'
 | See drives and progress | ✓ | ✓ | ✓ | ✓ |
 | Log drives, import RoadReady | ✓ | ✓ | ✓ | – |
 | Change and delete drives | All | All | Own | – |
+| Save or share the driving log PDF | ✓ | ✓ | – | – |
+| Backup files | ✓ | – | – | – |
 | Invite people | ✓ | ✓ | – | – |
 | Change roles, remove people | ✓ | Some | – | – |
 | Finish the log, delete the driver | ✓ | – | – | – |
@@ -64,7 +66,7 @@ On the **Family** tab, tap **Change** next to the person and pick their new role
 
 **To leave a driver yourself**: on the Family tab, tap **Leave this driver**. Anyone except the owner can leave. You'd need a new invitation to come back.
 
-> When you leave or are removed, your phone keeps a read-only copy of the drives under **Settings → Archived drivers**. You can save a PDF from it.
+> When a guardian or supervisor leaves or is removed, their phone keeps a read-only copy of the drives under **Settings → Archived drivers**. They can save a PDF from it. Viewers don't keep a copy.
 
 ## Handing a driver over
 
@@ -84,6 +86,6 @@ Only the owner can delete a driver. It removes the driver and every drive **for 
 2. Open the **Driver** tab and tap **Delete driver**.
 3. Type the driver's name to confirm.
 
-> The owner can restore it from **Settings → Recently deleted drivers** for 30 days. After that it's gone for good, and the others keep a read-only copy under Archived drivers.
+> The owner can restore it from **Settings → Recently deleted drivers** for 30 days. After that it's gone for good, and guardians and supervisors keep a read-only copy under Archived drivers.
 
 If the hours are done, [finishing the log](Progress-and-driving-log#finishing-a-log) is usually better than deleting it.
