@@ -61,4 +61,15 @@ The whole drive counts toward each skill it's marked with, so a snowy drive on i
 - **Roadworthy**: the big one. Every hour Michigan asks for: 50, with 10 at night.
 - **All-rounder**: the bonus on top. Roadworthy, plus Bronze on the highway, in the city, on rural roads and in bad weather.
 
+## Certificate of completion
+
+When a driver earns the **Roadworthy** badge, they get a certificate to print and frame.
+
+1. Open the driver's **Achievements** (tap the level card on Home).
+2. On the **Certificate of completion** card, tap **Save as PDF** to keep it, or **Share** to send or print it.
+
+It shows the driver's name, their hours (and how many after dark), drives, level, badge count, the best tier of each skill, and the Roadworthy crest. The date is the day they became Roadworthy; the numbers are as of when you save it, so saving it again later brings it up to date. There's a line for a proud parent to sign.
+
+Everyone who shares the driver can save it, including the driver if they're a viewer. Until it's earned, the card shows what's still needed.
+
 > ⚠️ Badges are for motivation. They don't replace the state's requirements, and the supervising parent decides when a driver is ready.
