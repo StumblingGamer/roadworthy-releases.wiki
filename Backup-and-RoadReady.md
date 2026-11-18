@@ -49,7 +49,9 @@ Imported drives are marked **Imported from RoadReady** in History, and as logged
 
 > **The name must match.** The driver's name in the report has to match the name in Roadworthy (capital letters and extra spaces don't matter). If it doesn't, the import is refused, so drives never land on the wrong driver.
 
-- **Importing twice is safe.** Drives that are already there are skipped.
+- **Road type comes across.** RoadReady's Environment column (Local, Highway, Urban, Rural, Private, Major Road, Parking Lot, Vehicle Awareness, Other) becomes the same road type in Roadworthy.
+- **Weather only comes across from notes.** RoadReady's report doesn't include weather, so Roadworthy looks for words like rain, snow, fog or sleet in each drive's notes. Check the imported drives and add any weather that's missing.
+- **Importing twice is safe.** Drives that are already there are skipped (and aren't changed).
 - Owners, guardians and supervisors can import. Supervisors can only change the drives they imported themselves.
 - Starting fresh with a driver who isn't in Roadworthy yet? Tap the name at the top and choose **Import from a RoadReady PDF**. Roadworthy adds the driver with the name from the report, and you become the owner.
 
