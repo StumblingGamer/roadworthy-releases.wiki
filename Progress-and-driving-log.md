@@ -30,6 +30,8 @@ The driving log is a PDF of every completed drive. It shows the date, day and ni
 1. Open the driver and tap the **Reports** tab.
 2. Tap **Save as PDF** to keep it on your phone, or **Share** to email, text or print it.
 
+Only the owner and guardians can save or share it, since they're the ones who sign it. Everyone else sees the same drives and totals in the app.
+
 The Reports tab also shows totals by weather, road type and supervisor.
 
 ## Finishing a log
@@ -37,7 +39,7 @@ The Reports tab also shows totals by weather, road type and supervisor.
 When the driver has all their hours, the owner can **finish** the log. This locks it so the hours you sign for can't change afterwards.
 
 - Nobody can add, change or delete the driver's drives.
-- Everyone who shares the driver can still see the log and save the PDF.
+- Everyone who shares the driver can still see the log, and the owner and guardians can still save the PDF.
 - The log is kept for **one year**. A month before the end, a reminder shows the date. Then the driver moves to [Recently deleted](Backup-and-RoadReady#getting-deleted-things-back), and 30 days after that it's gone for good.
 
 ### To finish a log
