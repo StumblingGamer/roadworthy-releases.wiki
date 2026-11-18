@@ -12,7 +12,7 @@ Every drive earns **XP**. XP raises the driver's **level**, and special drives u
 |---|---|
 | Every minute | 1 |
 | Every minute after dark | +1 more |
-| Every minute in rain, snow or ice | +1 more |
+| Every minute in bad weather (rain, snow, fog, storm, hail, sleet, freezing rain or icy roads) | +1 more |
 | Every minute on the highway | +½ more |
 | Each badge earned | bonus XP (50 to 500) |
 
@@ -35,24 +35,30 @@ The first drive or two level up quickly. Later levels take longer.
 
 ## Skills
 
-Five skills each grow from **Bronze** to **Silver**, **Gold** and **Platinum** with hours of that kind of driving:
+Nine skills each grow from **Bronze** to **Silver**, **Gold** and **Platinum** with hours of that kind of driving. They give credit for whatever the driver ended up driving in, and together they show where a driver has plenty of experience and where they still need some.
 
-| Skill | Bronze | Silver | Gold | Platinum |
-|---|---|---|---|---|
-| Night | 1h | 3h | 6h | 10h |
-| Highway | 1h | 3h | 6h | 10h |
-| City | 2h | 5h | 10h | 20h |
-| Rural | 1h | 3h | 6h | 10h |
-| Bad weather (rain, snow or ice) | 30m | 2h | 4h | 8h |
+| Skill | Counts drives marked | Bronze | Silver | Gold | Platinum |
+|---|---|---|---|---|---|
+| Night | (minutes after dark) | 1h | 3h | 6h | 10h |
+| Highway | Highway | 1h | 3h | 6h | 10h |
+| City | Urban, Major road | 2h | 5h | 10h | 20h |
+| Rural | Rural | 1h | 3h | 6h | 10h |
+| Bad weather | Any bad weather: Rain, Snow, Fog, Storm, Hail, Sleet, Freezing rain, Icy roads | 30m | 2h | 4h | 8h |
+| Rain | Rain, Storm | 30m | 2h | 4h | 8h |
+| Snow | Snow | 30m | 2h | 4h | 8h |
+| Icy roads | Icy roads, Sleet, Freezing rain | 30m | 1h | 2h | 4h |
+| Fog | Fog | 15m | 30m | 1h | 2h |
 
-A drive counts toward a skill when its details say so (for example, Road type: Highway). Night time comes from the minutes after dark.
+The whole drive counts toward each skill it's marked with, so a snowy drive on icy roads counts toward Snow, Icy roads and Bad weather. What each choice means is on [Logging drives](Logging-drives#weather-and-road-types).
 
 ## Badges
 
-- **Firsts**: the first drive, and the first time at night, in rain, snow and ice, on the highway, in the city, on country roads, and for an hour or more.
+- **Firsts**: the first drive, and the first time at night, in rain, snow, fog and on icy roads, on the highway, in the city, on rural roads, and for an hour or more.
+- **Rough weather**: Storm rider, Hail survivor, Sleet steady and Glaze master (freezing rain). Nobody should go out in these on purpose, so each is a one-time badge for when it does happen, and they're never suggested as the next badge. The time still counts toward Bad weather (and storms toward Rain, sleet and freezing rain toward Icy roads).
 - **Skills**: one badge for each skill tier.
 - **Milestones**: 10, 25, 30 (Segment 2), 40 and 50 hours, and 10, 25 and 50 drives.
 - **Secret badges**: shown as **?** until earned. Keep driving to find them.
-- **Roadworthy**: the big one. All the hours Michigan asks for (50, with 10 at night), plus at least Bronze in highway, city, rural and bad weather driving.
+- **Roadworthy**: the big one. Every hour Michigan asks for: 50, with 10 at night.
+- **All-rounder**: the bonus on top. Roadworthy, plus Bronze on the highway, in the city, on rural roads and in bad weather.
 
 > ⚠️ Badges are for motivation. They don't replace the state's requirements, and the supervising parent decides when a driver is ready.
