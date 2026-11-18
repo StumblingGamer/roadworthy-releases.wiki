@@ -15,13 +15,48 @@ One phone can time one drive at a time. Two adults in the same car only need to 
 After each drive, Roadworthy asks:
 
 - **Time of day**: day or night. Usually it's filled in for you (see [Day and night](#day-and-night)).
-- **Weather**: dry, rain, snow or ice.
-- **Road type**: city, highway or rural.
+- **Weather** and **Road type**: pick every one that fits (see [Weather and road types](#weather-and-road-types)). Tap **ⓘ** next to either heading in the app for the same explanations.
 - **Driving supervisor**: the adult who rode along. It's filled in with your name; change it if someone else supervised.
 - **Distance** in miles (optional).
 - **Notes** (optional): anything worth remembering, like "first time on the freeway".
 
 The length of a timed drive can't be changed. It was measured, which is what makes the log trustworthy.
+
+## Weather and road types
+
+The choices match RoadReady's, so RoadReady imports keep them. Pick more than one if the drive had more than one; the whole drive counts toward each choice.
+
+**Road type**
+
+| Choice | What it means |
+|---|---|
+| Parking lot | An empty or quiet lot. For the basics: starting, stopping, turning and parking. |
+| Local | Neighborhood and side streets. Slow (about 25 mph), stop signs, parked cars, kids and pets. |
+| Urban | Downtown and busy city streets: traffic lights, several lanes, people walking, buses, parallel parking. |
+| Major road | Big roads with several lanes at 35 to 55 mph, traffic lights and lots of driveways, like Michigan's mile roads. |
+| Highway | Freeways and expressways with on and off ramps, 55 to 70 mph (like I-94 or US-23). |
+| Rural | Country roads outside town: two lanes, about 55 mph, few lights, curves, hills, gravel, deer and tractors. |
+| Private | Private property, like a farm, a long driveway or a closed course. |
+| Vehicle awareness | Getting to know the car: mirrors, seat, lights, wipers, gauges and checking around it before driving. |
+| Other | Anything else. Add a note to say what it was. |
+
+**Weather**
+
+| Choice | What it means |
+|---|---|
+| Clear | Sunny or clear sky, dry roads. |
+| Cloudy | Gray sky, but the roads are dry. |
+| Rain | Any rain, light or heavy. Wet roads take longer to stop on. |
+| Snow | Snow falling, or snow on the road. |
+| Fog | Fog or mist that makes it hard to see far ahead. |
+| Windy | Strong wind pushing the car, mostly on open roads and bridges. |
+| Storm | A thunderstorm or a heavy downpour. |
+| Hail | Hail falling. Nobody plans this one: pull over somewhere safe if it gets heavy. |
+| Sleet | Ice pellets, or a mix of rain and snow. |
+| Freezing rain | Rain that freezes when it lands, glazing the road and the windshield. |
+| Icy roads | Ice on the road (black ice, packed snow), even if nothing is falling now. |
+
+Not sure between two? Pick both. **Urban** versus **Rural** is mostly about how built up it is: buildings, lights and people walking mean Urban; fields, trees and long gaps between houses mean Rural.
 
 ## Day and night
 
