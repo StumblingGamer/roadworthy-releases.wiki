@@ -57,10 +57,12 @@ Imported drives are marked **Imported from RoadReady** in History, and as logged
 
 ## Backup files
 
-You don't need these: your account already keeps everything. A backup file is an extra copy you keep yourself.
+You don't need these: your account already keeps everything. A backup file is an extra copy, for the **owner** to keep.
 
-- **Settings → Export backup** saves a file with your drivers and drives.
-- **Settings → Import backup** reads one back. Only what's missing gets added; nothing already in the app is changed.
+- **Settings → Export backup** saves a file with the drivers you own and their drives.
+- **Settings → Import backup** reads one back. Only what's missing gets added; nothing already in the app is changed. Only drivers you own come in; anything else in the file is left out.
+
+Guardians, supervisors and viewers don't need backup files: everything shared with them is in their account. On a new phone, they sign in and it all comes back.
 
 ## Getting deleted things back
 
@@ -73,7 +75,7 @@ The owner can also choose **Delete forever** to remove something right away. Tha
 
 ## Archived drivers
 
-If a driver you share is deleted for good by its owner, or you leave or are removed, your phone keeps a **read-only copy** of their drives. Find it under **Settings → Archived drivers**.
+If a driver you're a guardian or supervisor for is deleted for good by its owner, or you leave or are removed, your phone keeps a **read-only copy** of their drives. Find it under **Settings → Archived drivers**.
 
 An archived copy is only on that phone. It isn't backed up or shared. You can save its driving log as a PDF, and remove it when you no longer need it.
 
