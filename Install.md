@@ -21,7 +21,7 @@ Now Roadworthy is with your other apps.
 1. Tap **New here? Create an account**. Type your email, make up a password, and tap **Create account**.
 2. We send you an email. Open it and tap the link inside.
    > **Don't see the email?** Wait a few minutes, then look in your **Spam** or **Junk** folder.
-3. Go back to Roadworthy. Fill in your name, your birthday and your state, tick the boxes, and tap **Continue**.
+3. Go back to Roadworthy. Fill in your name, your birthday and your state, tick the box to accept the terms, and tap **Continue**.
 4. Did Dave send you a **code**? Tap **Join with a code** and type it in. Now you can see the driver.
 
 ## 3. Log a drive
