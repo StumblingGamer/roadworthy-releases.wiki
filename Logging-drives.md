@@ -6,6 +6,8 @@
 4. When you're done, tap **Stop drive**, either in the app or in the notification.
 5. Fill in the details and tap **Save drive**.
 
+> The first time you log a drive, Roadworthy asks you once to confirm that you can supervise a learner driver in your state.
+
 > If you stop from the notification, the drive is saved right away. Roadworthy reminds you to add the details, and opens them the next time you open the app.
 
 One phone can time one drive at a time. Two adults in the same car only need to time it on one phone; everyone sharing the driver sees it.
