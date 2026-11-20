@@ -16,6 +16,19 @@ Tap **Use my current location** once where you usually drive. Only a rough locat
 
 With **Measure distance with GPS** on, Roadworthy counts the miles while a drive is timed. Only the total is saved, never the route. Turn it off if you'd rather type the miles yourself.
 
+## Notifications
+
+Roadworthy can send two kinds of notifications. Turn either off under **Notifications** in Settings.
+
+- **Reminders**: a nudge when there hasn't been a drive for a week, and once more at two weeks. Then nothing until the next drive. The driver also hears when a badge is close ("Just 20 minutes on the highway to earn Highway Bronze"). Early each month, a short recap of last month. Two a week at most, and they stop once the state's hours are done.
+- **Progress**: new badges and levels, and when the driver is Roadworthy. Owners and guardians also hear about drives someone else logged.
+
+What you get depends on your [role](Drivers-and-family#roles-who-can-do-what). Reminders are written for you: the driver is asked about a drive, parents are asked to plan one. Supervisors get reminders only if the owner turns them on. Viewers get progress only.
+
+> Never between 9 pm and 8 am, and never while a drive is being timed on that phone. Rough weather is never suggested. Each phone works these out from the drives it already has, so they can take a few hours to arrive.
+
+Nothing showing? Check that notifications are allowed for Roadworthy in your phone's settings. Settings shows **Turn them on** if they're off.
+
 ## App lock
 
 Turn on **Require fingerprint, face or PIN** so nobody else who picks up your phone can open Roadworthy. It asks when the app opens, or after it's been in the background for a minute. It also hides the app's screen in the recent-apps view.
