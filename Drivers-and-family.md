@@ -61,10 +61,10 @@ The driver and their drives appear a moment later.
 
 On the **Family** tab, tap **Change** next to the person and pick their new role.
 
-- The owner can change anyone's role except their own. Only the owner can make someone the driver, and only while there isn't one.
+- The owner can change anyone's role except their own. Only the owner can make someone the driver, only while there isn't one, and only the driver's own account: its name has to match the driver's name.
 - Guardians can move people between supervisor and viewer.
 
-**Reminders for a supervisor**: supervisors don't get reminders unless the owner turns them on. On the Family tab, the owner taps **Change** next to the supervisor and turns on **Reminders**. Then they get a nudge too when the driver hasn't driven in a while.
+**Reminders for a supervisor**: supervisors don't get reminders unless the owner turns them on. On the Family tab, the owner taps **Change** next to them, chooses **Supervisor**, turns on **Reminders**, and taps **Save**. Then they get a nudge too when the driver hasn't driven in a while.
 
 ## Removing someone, or leaving
 
