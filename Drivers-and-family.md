@@ -17,20 +17,22 @@ Everyone who shares a driver has a role. You can see your role under the driver'
 - **Owner**: the person in charge. There is only one.
 - **Guardian**: for a parent or guardian. Sees and changes every drive, and can invite others.
 - **Supervisor**: for another licensed adult who rides along. Sees every drive, logs drives, and changes only their own.
-- **Viewer**: for a grandparent, or the driver themselves. Sees drives and progress, but can't change anything.
+- **Driver**: the learner themself, on their own phone and account. Sees their drives, progress and badges, and gets reminders and tips meant for them. Can't change anything. There can be one.
+- **Viewer**: for a grandparent or a friend. Sees drives and progress, but can't change anything.
 
-| | Owner | Guardian | Supervisor | Viewer |
-|---|:-:|:-:|:-:|:-:|
-| See drives and progress | ✓ | ✓ | ✓ | ✓ |
-| Log drives, import RoadReady | ✓ | ✓ | ✓ | – |
-| Change and delete drives | All | All | Own | – |
-| Save or share the driving log PDF | ✓ | ✓ | – | – |
-| Backup files | ✓ | – | – | – |
-| Invite people | ✓ | ✓ | – | – |
-| Change roles, remove people | ✓ | Some | – | – |
-| Finish the log, delete the driver | ✓ | – | – | – |
+| | Owner | Guardian | Supervisor | Driver | Viewer |
+|---|:-:|:-:|:-:|:-:|:-:|
+| See drives and progress | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Log drives, import RoadReady | ✓ | ✓ | ✓ | – | – |
+| Change and delete drives | All | All | Own | – | – |
+| Save or share the driving log PDF | ✓ | ✓ | – | – | – |
+| Backup files | ✓ | – | – | – | – |
+| Invite people | ✓ | ✓ | – | – | – |
+| Change roles, remove people | ✓ | Some | – | – | – |
+| Finish the log, delete the driver | ✓ | – | – | – | – |
+| [Reminders](Settings-and-account#notifications) | ✓ | ✓ | If the owner turns them on | ✓ | – |
 
-"Own": only the drives they logged. "Some": guardians can change and remove supervisors and viewers, but not other guardians.
+"Own": only the drives they logged. "Some": guardians can change and remove supervisors and viewers, and remove the driver, but not other guardians.
 
 ## Inviting someone
 
@@ -42,6 +44,8 @@ Owners and guardians can invite people.
 4. Tap **Create code**, then send the code by text or email.
 
 > Each code is for **one person** and works **once**. It runs out after 7 days. Open invitations are listed on the Family tab, where you can share them again or cancel them.
+
+**Inviting the driver**: choose **Driver** as the role. The driver signs up with their own account, using the name on their permit: a Driver code only works for an account with that exact name.
 
 New to Roadworthy? Send them the [install page](Install) too. Anyone can open it from **ⓘ → How to install (to share)** in the app.
 
@@ -57,16 +61,18 @@ The driver and their drives appear a moment later.
 
 On the **Family** tab, tap **Change** next to the person and pick their new role.
 
-- The owner can change anyone's role except their own.
+- The owner can change anyone's role except their own. Only the owner can make someone the driver, and only while there isn't one.
 - Guardians can move people between supervisor and viewer.
+
+**Reminders for a supervisor**: supervisors don't get reminders unless the owner turns them on. On the Family tab, the owner taps **Change** next to the supervisor and turns on **Reminders**. Then they get a nudge too when the driver hasn't driven in a while.
 
 ## Removing someone, or leaving
 
-**To remove someone**: on the Family tab, tap **Change** next to them and choose **Remove from** (the driver's name). The owner can remove anyone; guardians can remove supervisors and viewers. The drives they logged stay in the log.
+**To remove someone**: on the Family tab, tap **Change** next to them and choose **Remove from** (the driver's name). The owner can remove anyone; guardians can remove supervisors, viewers and the driver. The drives they logged stay in the log.
 
 **To leave a driver yourself**: on the Family tab, tap **Leave this driver**. Anyone except the owner can leave. You'd need a new invitation to come back.
 
-> When a guardian or supervisor leaves or is removed, their phone keeps a read-only copy of the drives under **Settings → Archived drivers**. They can save a PDF from it. Viewers don't keep a copy.
+> When a guardian or supervisor leaves or is removed, their phone keeps a read-only copy of the drives under **Settings → Archived drivers**. They can save a PDF from it. Viewers and the driver don't keep a copy.
 
 ## Handing a driver over
 
