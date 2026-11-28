@@ -105,6 +105,6 @@ Who can change what:
 
 - **Owners and guardians** can change and delete every drive.
 - **Supervisors** can change and delete only the drives they logged.
-- **Viewers** can look, but can't change anything.
+- **The driver** and **viewers** can look, but can't change anything.
 
 When a driver's log is [finished](Progress-and-driving-log#finishing-a-log), nobody can change its drives.
