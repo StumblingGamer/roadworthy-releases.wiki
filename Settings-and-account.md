@@ -41,6 +41,10 @@ A drive being timed keeps running while the app is locked.
 
 Under **Theme**, pick a color style (Roadworthy, Fresh, Night Drive or Open Road). Then choose **Light**, **Dark**, or **Match my phone**.
 
+## Tips
+
+Each driver's Home tab shows a [tip for the day](Progress-and-driving-log#seeing-progress). Don't want them? Turn off **Tips on Home**. It only changes this phone.
+
 ## Updates
 
 When there's a new version, Roadworthy shows what's new each time you open it. Tap **Update**. **Later** closes the message, but a line at the top of the screen stays until you update; tap **Update** on it any time.
