@@ -4,7 +4,7 @@ Every drive earns **XP**. XP raises the driver's **level**, and special drives u
 
 - **Home** shows a level card at the top: the level, the title, how much XP to the next level, and the badge that's closest.
 - **Tap the level card** to open the Achievements screen with every skill and badge. Tap any badge for details.
-- **After a drive**, Roadworthy celebrates what was earned. Everyone else sharing the driver sees the celebration the next time they open the app.
+- **After a drive**, Roadworthy celebrates what was earned. Everyone else sharing the driver gets a [notification](Settings-and-account#notifications), or sees the celebration the next time they open the app.
 
 ## Earning XP
 
@@ -70,6 +70,6 @@ When a driver earns the **Roadworthy** badge, they get a certificate to print an
 
 It shows the driver's name, their hours (and how many after dark), drives, level, badge count, the best tier of each skill, and the Roadworthy crest. The date is the day they became Roadworthy; the numbers are as of when you save it, so saving it again later brings it up to date. There's a line for a proud parent to sign.
 
-Everyone who shares the driver can save it, including the driver if they're a viewer. Until it's earned, the card shows what's still needed.
+Everyone who shares the driver can save it, including the driver on their own account. Until it's earned, the card shows what's still needed.
 
 > ⚠️ Badges are for motivation. They don't replace the state's requirements, and the supervising parent decides when a driver is ready.
