@@ -24,7 +24,7 @@ Roadworthy isn't made or approved by the State of Michigan. It's a careful recor
 
 <details><summary><b>Who can see our drives?</b></summary>
 
-Only the people who share that driver (see [roles](Drivers-and-family#roles-who-can-do-what)). Your driving area is a rough location that stays on your phone, and GPS saves only the total miles, never the route. If the app crashes, it sends a crash report so the problem can be fixed. Crash reports don't include your drives.
+Only the people who share that driver (see [roles](Drivers-and-family#roles-who-can-do-what)). Your driving area is a rough location that stays on your phone, and GPS saves only the total miles, never the route. Notifications and tips are worked out on your phone. If the app crashes, it sends a crash report so the problem can be fixed. Crash reports don't include your drives. The full Privacy Policy is in **Settings → Edit profile**.
 </details>
 
 <details><summary><b>Does it use a lot of battery?</b></summary>
@@ -73,7 +73,7 @@ It's kept for 30 days. Drives: **History → Recently deleted**. Drivers: **Sett
 
 <details><summary><b>The confirmation email didn't arrive.</b></summary>
 
-Wait a few minutes, then look in your **Spam** or **Junk** folder. It comes from **noreply@roadworthy-3985b.firebaseapp.com**. AOL and Yahoo mail can hold it for 15 minutes or more. Still nothing? Tap **Send the email again**. Gmail usually gets it within seconds.
+Wait a few minutes, then look in your **Spam** or **Junk** folder. It comes from **noreply@roadworthy.s1survival.com**. Still nothing? Tap **Send the email again**.
 </details>
 
 <details><summary><b>I forgot my password.</b></summary>
@@ -86,9 +86,26 @@ On the sign-in screen, type your email and tap **Forgot password?**. Follow the 
 Each code works once, for one person, and runs out after 7 days. Ask for a new one. Codes don't care about capital letters, and the dash is optional.
 </details>
 
+<details><summary><b>I'm the driver. Why can't I add drives?</b></summary>
+
+The driver's own account can see everything but change nothing, so the hours are always logged by the adult who rode along. Ask your supervisor to start the drive on their phone. Never use the app while you're driving.
+</details>
+
 <details><summary><b>The driver's name is spelled wrong.</b></summary>
 
 Names can't be changed once a driver is added, because the name goes on the signed log. Ask Dave.
+</details>
+
+## Notifications
+
+<details><summary><b>Someone logged a drive, but my notification came late.</b></summary>
+
+Each phone works out its own notifications from the drives it has, with no server sending them. While Roadworthy is open in the background, news usually comes within about 10 minutes, because Android only lets a background app go online every few minutes. If your phone has closed Roadworthy, it can take a few hours. If you open the app first, you see the news on screen instead.
+</details>
+
+<details><summary><b>I never get any notifications.</b></summary>
+
+Check that notifications are allowed for Roadworthy in your phone's settings (Settings in Roadworthy shows **Turn them on** if they're off), and that **Reminders** and **Progress** are on. Most reminders come after a week without a drive, and only between 3 and 9 pm on weekdays or 10 am and 9 pm at weekends. See [Notifications](Settings-and-account#notifications).
 </details>
 
 ## Backup and RoadReady
@@ -133,11 +150,6 @@ Your copy came from a different build. Make sure the status line says **Backed u
 <details><summary><b>I tapped Update, but nothing happened.</b></summary>
 
 The first update needs your OK: turn on **Allow from this source** when the phone asks, then go back and tap **Update** again. If a drive is being timed, stop it first.
-</details>
-
-<details><summary><b>The update message showed odd symbols like ** or ##.</b></summary>
-
-Versions before 0.25.2 showed the release notes exactly as typed. From 0.25.2 on, they show as plain text.
 </details>
 
 ---
