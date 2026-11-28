@@ -22,6 +22,7 @@ Now Roadworthy is with your other apps.
 2. We send you an email. Open it and tap the link inside.
    > **Don't see the email?** Wait a few minutes, then look in your **Spam** or **Junk** folder.
 3. Go back to Roadworthy. Fill in your name, your birthday and your state, tick the box to accept the terms, and tap **Continue**.
+   > **Are you the learner?** Use your first and last name exactly as on your permit, or your Driver code won't work.
 4. Did Dave send you a **code**? Tap **Join with a code** and type it in. Now you can see the driver.
 
 ## 3. Log a drive
