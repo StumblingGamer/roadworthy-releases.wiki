@@ -6,6 +6,8 @@ Your name, date of birth and state. Tap **Edit profile** to change them.
 
 Your name is filled in as the supervisor on each drive you log, and it's what family see on the Family tab.
 
+The **Terms of Use** and **Privacy Policy** you agreed to are in Edit profile, under your details. Questions about them, or about your data: roadworthy.app.dev@gmail.com.
+
 ## Driving area
 
 Roadworthy uses this to work out sunset and sunrise, so each drive is marked day or night. It starts out set to Lansing, Michigan.
