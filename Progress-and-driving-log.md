@@ -2,6 +2,8 @@
 
 The driver's **Home** tab shows:
 
+- The driver's [level and next badge](Achievements).
+- **A tip for today**: a driving tip for the driver, and a coaching tip for owners, guardians and supervisors. It fits how far along the driver is, the season, and kinds of driving they haven't tried yet. Tap **Another tip** for a different one. Viewers don't see tips. To hide them, turn off **Tips on Home** in Settings.
 - **Total driving time** against the hours needed (of 50h), how much is left to go, the night hours (of 10h), and the number of drives.
 - A card for each of the state's goals, with a bar showing day and night hours so far.
 - The latest drives.
