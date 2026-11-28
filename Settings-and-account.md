@@ -25,7 +25,7 @@ Roadworthy can send two kinds of notifications. Turn either off under **Notifica
 
 What you get depends on your [role](Drivers-and-family#roles-who-can-do-what). Reminders are written for you: the driver is asked about a drive, parents are asked to plan one. Supervisors get reminders only if the owner turns them on. Viewers get progress only.
 
-> Never between 9 pm and 8 am, and never while a drive is being timed on that phone. Rough weather is never suggested. Each phone works these out itself, from the drives it has. News usually comes within a minute, but if your phone has closed Roadworthy in the background, it can take a few hours.
+> Never between 9 pm and 8 am, and never while a drive is being timed on that phone. Rough weather is never suggested. Each phone works these out itself, from the drives it has. News usually comes within about 10 minutes, but if your phone has closed Roadworthy in the background, it can take a few hours.
 
 Nothing showing? Check that notifications are allowed for Roadworthy in your phone's settings. Settings shows **Turn them on** if they're off.
 
